@@ -1,0 +1,18 @@
+# Virtual environments & Python cache
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Secrets & local session files
+.env
+.env.*
+!.env.example
+deepseek_session.json
+*session*.json
+
+# Build / logs / editor clutter
+*.log
+.DS_Store
+Thumbs.db
